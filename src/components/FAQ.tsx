@@ -30,6 +30,14 @@ const faqs = [
   {
     question: "Does Power Soul Fitness offer classes for women and kids?",
     answer: "Yes, we provide dedicated batches for women and practical self-defense training for ladies and kids. Our goal is to provide a safe, disciplined, and motivating environment for everyone in the Lonar and Buldhana community."
+  },
+  {
+    question: "Does Power Soul Fitness offer a Day Pass for Lonar Crater tourists and travelers?",
+    answer: "Yes! Tourists and short-term visitors exploring the world-famous Lonar Crater Lake can get daily and weekly workout passes. Located just 2 minutes (1.2 km) from the crater area opposite Limbi Lake, travelers enjoy full access to our AC gym, steam bath, and clean hot/cold shower facilities."
+  },
+  {
+    question: "How far is Power Soul Fitness from Mehkar and Sultanpur?",
+    answer: "Power Soul Fitness is located 14 km (12–15 minutes drive) from Sultanpur via Loni-Sultanpur Road, and 21 km (20–25 minutes drive) from Mehkar via the Lonar-Mehkar Highway. Dedicated free on-site parking is available for all commuter members."
   }
 ];
 

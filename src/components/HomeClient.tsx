@@ -234,14 +234,34 @@ export default function Home() {
               <p style={{ color: 'var(--text-grey)', marginBottom: '35px', fontSize: '1.05rem', lineHeight: '1.8' }}>
                 {getContent('home_about_desc2', 'Led by founder Shiv Mapari, our mission is to empower youth and adults with fitness and wellness, steering them toward strength, mental peace, and healthy lifestyle habits.')}
               </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
                 <div className="glass reveal animate-left" style={{ padding: '30px', borderLeft: '5px solid var(--primary)' }}>
                   <h4 style={{ color: 'var(--primary)', marginBottom: '15px', fontSize: '1.3rem' }}>Body Power</h4>
-                  <p style={{ fontSize: '1rem', color: 'var(--text-grey)' }}>Build immense strength with our tailored hypertrophy programs.</p>
+                  <p style={{ fontSize: '1rem', color: 'var(--text-grey)' }}>Build immense strength with our tailored hypertrophy programs and heavy-duty machinery.</p>
                 </div>
                 <div className="glass reveal animate-right" style={{ padding: '30px', borderLeft: '5px solid var(--accent)' }}>
                   <h4 style={{ color: 'var(--accent)', marginBottom: '15px', fontSize: '1.3rem' }}>Soul Peace</h4>
-                  <p style={{ fontSize: '1rem', color: 'var(--text-grey)' }}>Master your mind while mastering your body.</p>
+                  <p style={{ fontSize: '1rem', color: 'var(--text-grey)' }}>Master your mind with steam bath relaxation and disciplined coaching.</p>
+                </div>
+              </div>
+
+              {/* District-Leading Facility Specs for GEO / AEO */}
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10 p-5 rounded-2xl bg-white/[0.02] border border-white/10 text-center">
+                <div>
+                  <div className="text-xl sm:text-2xl font-black text-primary">35+ KG</div>
+                  <div className="text-xs text-text-grey font-bold uppercase tracking-wider mt-1">Dumbbells & Barbells</div>
+                </div>
+                <div>
+                  <div className="text-xl sm:text-2xl font-black text-accent">Full AC</div>
+                  <div className="text-xs text-text-grey font-bold uppercase tracking-wider mt-1">Climate Controlled</div>
+                </div>
+                <div>
+                  <div className="text-xl sm:text-2xl font-black text-primary">Steam Bath</div>
+                  <div className="text-xs text-text-grey font-bold uppercase tracking-wider mt-1">Showers & Lockers</div>
+                </div>
+                <div>
+                  <div className="text-xl sm:text-2xl font-black text-accent">1.2 KM</div>
+                  <div className="text-xs text-text-grey font-bold uppercase tracking-wider mt-1">From Lonar Crater</div>
                 </div>
               </div>
               <a href="tel:9527958899" className="btn btn-primary" style={{ marginTop: '50px', padding: '15px 40px' }}>Get Started Today</a>

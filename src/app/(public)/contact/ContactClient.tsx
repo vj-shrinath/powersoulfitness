@@ -322,6 +322,82 @@ export default function ContactClient() {
           </div>
         </div>
       </section>
+
+      {/* Regional Proximity & Commuter Travel Guide */}
+      <section className="py-12 md:py-20" style={{ backgroundColor: 'var(--bg-dark-alt)', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
+        <div className="container px-4">
+          <div className="text-center mb-14 reveal animate-up">
+            <p className="text-primary font-bold tracking-widest text-xs uppercase mb-2">Easy Regional Access</p>
+            <h2 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight mb-4">
+              How To Reach <span className="gradient-text">Power Soul Fitness</span>
+            </h2>
+            <p className="text-text-grey max-w-2xl mx-auto text-base">
+              Conveniently located opposite Limbi Lake on Loni Road in Lonar taluka. Easily accessible by car, bike, or bus from all major towns across Buldhana district.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              {
+                from: "Lonar Crater & Bus Stand",
+                time: "2 – 3 Mins",
+                dist: "1.2 km away",
+                route: "Direct via Loni Road opposite Limbi Lake",
+                icon: "fas fa-meteor",
+                highlight: "Tourist Friendly"
+              },
+              {
+                from: "Sultanpur Junction",
+                time: "12 – 15 Mins",
+                dist: "14 km away",
+                route: "Fast commute via Loni-Sultanpur Road",
+                icon: "fas fa-road",
+                highlight: "Daily Commuters"
+              },
+              {
+                from: "Mehkar Commercial Hub",
+                time: "20 – 25 Mins",
+                dist: "21 km away",
+                route: "Straight drive via Lonar-Mehkar Highway",
+                icon: "fas fa-car",
+                highlight: "District Hub"
+              },
+              {
+                from: "Chikhli & Sindkhed Raja",
+                time: "35 – 45 Mins",
+                dist: "35-45 km",
+                route: "Connected via State Highway network",
+                icon: "fas fa-map-marked-alt",
+                highlight: "Weekend Batches"
+              }
+            ].map((item, index) => (
+              <div
+                key={index}
+                className="glass rounded-2xl p-6 reveal animate-up text-center border border-white/10 hover:border-primary/40 transition-all duration-300"
+                style={{ backgroundColor: 'rgba(255,255,255,0.02)' }}
+              >
+                <div className="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center mx-auto mb-4 text-primary">
+                  <i className={`${item.icon} text-lg`}></i>
+                </div>
+                <span className="text-xs font-bold text-accent uppercase tracking-wider block mb-1">{item.highlight}</span>
+                <h3 className="text-white text-lg font-bold mb-1">{item.from}</h3>
+                <div className="text-2xl font-black text-primary mb-1">{item.time}</div>
+                <div className="text-xs text-text-grey font-semibold mb-3">{item.dist}</div>
+                <p className="text-xs text-text-grey leading-relaxed">{item.route}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-10 p-6 glass rounded-2xl border border-white/10 text-center max-w-3xl mx-auto">
+            <p className="text-white text-sm font-semibold mb-1">
+              <i className="fas fa-parking text-primary mr-2"></i> Free On-Site Parking Available
+            </p>
+            <p className="text-text-grey text-xs">
+              Dedicated parking space for 2-wheelers and 4-wheelers directly in front of the gym. Ample space for members commuting from Mehkar, Sultanpur, and Lonar Crater tourists.
+            </p>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

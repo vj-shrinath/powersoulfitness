@@ -78,6 +78,22 @@ const serviceSchema = {
           "name": "Self Defense for Women & Kids",
           "description": "Practical martial arts, situational awareness, and physical conditioning classes for ladies and young athletes."
         }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Lonar Crater Tourist & Traveler Day Pass",
+          "description": "Flexible single-day and weekly workout passes for tourists visiting Lonar Crater Lake, with full access to AC gym floor, steam bath, and shower facilities."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Student & Commuter Memberships (Mehkar & Sultanpur)",
+          "description": "Discounted packages with flexible morning and evening timings designed for college students and professionals commuting across Buldhana district."
+        }
       }
     ]
   }
