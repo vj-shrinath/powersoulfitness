@@ -332,25 +332,25 @@ export default function ContactClient() {
               How To Reach <span className="gradient-text">Power Soul Fitness</span>
             </h2>
             <p className="text-text-grey max-w-2xl mx-auto text-base">
-              Conveniently located opposite Limbi Lake on Loni Road in Lonar taluka. Easily accessible by car, bike, or bus from all major towns across Buldhana district.
+              Conveniently located opposite Limbi Lake on Loni Road in Lonar taluka (Pin Code: 443302). A vital fitness stop for Lonar lake tourism, MTDC Resort Lonar guests, and commuters from Mehkar, Takali, and Sultanpur.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                from: "Lonar Crater & Bus Stand",
-                time: "2 – 3 Mins",
-                dist: "1.2 km away",
-                route: "Direct via Loni Road opposite Limbi Lake",
-                icon: "fas fa-meteor",
-                highlight: "Tourist Friendly"
+                from: "MTDC Resort & Lonar Crater",
+                time: "3 – 4 Mins",
+                dist: "1.8 km (Pin Code: 443302)",
+                route: "Direct via Loni Road past Limbi Lake. Ideal for resort guests & crater tourists.",
+                icon: "fas fa-hotel",
+                highlight: "MTDC Resort & Tourism"
               },
               {
-                from: "Sultanpur Junction",
-                time: "12 – 15 Mins",
-                dist: "14 km away",
-                route: "Fast commute via Loni-Sultanpur Road",
+                from: "Sultanpur & Takali Lonar",
+                time: "10 – 15 Mins",
+                dist: "12-14 km away",
+                route: "Fast commute via Loni-Sultanpur Road for daily workout members.",
                 icon: "fas fa-road",
                 highlight: "Daily Commuters"
               },
@@ -358,17 +358,17 @@ export default function ContactClient() {
                 from: "Mehkar Commercial Hub",
                 time: "20 – 25 Mins",
                 dist: "21 km away",
-                route: "Straight drive via Lonar-Mehkar Highway",
+                route: "Smooth drive via Lonar-Mehkar Highway to Buldhana's biggest gym.",
                 icon: "fas fa-car",
                 highlight: "District Hub"
               },
               {
-                from: "Chikhli & Sindkhed Raja",
-                time: "35 – 45 Mins",
-                dist: "35-45 km",
-                route: "Connected via State Highway network",
-                icon: "fas fa-map-marked-alt",
-                highlight: "Weekend Batches"
+                from: "Shegaon to Lonar Circuit",
+                time: "1.5 – 2 Hours",
+                dist: "105 km (via Chikhli)",
+                route: "Popular Buldhana pilgrimage & tourism route. Workout day passes available.",
+                icon: "fas fa-route",
+                highlight: "Travel & Pilgrims"
               }
             ].map((item, index) => (
               <div

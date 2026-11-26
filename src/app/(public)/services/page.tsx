@@ -38,6 +38,7 @@ const serviceSchema = {
   "areaServed": [
     { "@type": "AdministrativeArea", "name": "Buldhana District" },
     { "@type": "City", "name": "Lonar" },
+    { "@type": "City", "name": "Takali Lonar" },
     { "@type": "City", "name": "Mehkar" },
     { "@type": "City", "name": "Sultanpur" },
     { "@type": "City", "name": "Sindkhed Raja" },

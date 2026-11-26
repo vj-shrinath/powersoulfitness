@@ -20,6 +20,11 @@ export const metadata: Metadata = {
     "Gym in Lonar",
     "Gym in Lonar taluka",
     "Best gym in Lonar",
+    "MTDC Resort Lonar",
+    "Lonar lake tourism",
+    "Lonar pin code 443302",
+    "Shegaon to Lonar distance",
+    "Takali Lonar",
     "Gym near Mehkar",
     "Gym near Sultanpur",
     "Gym in Sindkhed Raja",
@@ -117,6 +122,10 @@ const jsonLd = {
     {
       "@type": "City",
       "name": "Lonar"
+    },
+    {
+      "@type": "City",
+      "name": "Takali Lonar"
     },
     {
       "@type": "City",

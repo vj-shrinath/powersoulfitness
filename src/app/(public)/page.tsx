@@ -106,6 +106,22 @@ const faqSchema = {
         "@type": "Answer",
         "text": "Power Soul Fitness is located 14 km (12–15 minutes drive) from Sultanpur via Loni-Sultanpur Road, and 21 km (20–25 minutes drive) from Mehkar via the Lonar-Mehkar Highway. Dedicated free on-site parking is available for all commuter members."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Power Soul Fitness close to MTDC Resort Lonar for visiting tourists?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes! Power Soul Fitness is located just 3 to 4 minutes (1.8 km) from MTDC Resort Lonar, directly opposite Limbi Lake on Loni Road (Pin Code: 443302). It is the premier fitness destination for Lonar lake tourism, offering daily and weekly workout passes, luxury steam bath, and hot/cold showers for resort guests."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can travelers on the Shegaon to Lonar route get a workout pass?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes! Pilgrims and travelers journeying on the Shegaon to Lonar circuit (approx 105 km across Buldhana district) frequently visit Power Soul Fitness for temporary workout passes, post-drive stretching, and steam recovery before touring the Lonar Crater."
+      }
     }
   ]
 };
