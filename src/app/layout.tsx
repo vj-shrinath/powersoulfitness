@@ -10,11 +10,25 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "Power Soul Fitness - Best Gym in Lonar, Maharashtra",
-    template: "%s | Power Soul Fitness Lonar"
+    default: "Power Soul Fitness - Biggest Gym in Buldhana District | Lonar",
+    template: "%s | Power Soul Fitness (Buldhana & Lonar)"
   },
-  description: "Transform your body at Power Soul Fitness, the premier gym in Lonar. Expert personal training, modern equipment, and a dedicated fitness community.",
-  keywords: ["Gym in Lonar", "Best gym in Lonar", "Fitness center Lonar", "Personal trainer Lonar", "Weight loss Lonar", "Power Soul Fitness"],
+  description: "Power Soul Fitness is the biggest and most advanced gym in Buldhana district, located in Lonar taluka. Featuring complete AC, steam bath, private showers, imported strength equipment, personal training, and dedicated ladies batch. Serving Lonar, Mehkar, Sultanpur, and Buldhana.",
+  keywords: [
+    "Biggest gym in Buldhana district",
+    "Best gym in Buldhana",
+    "Gym in Lonar",
+    "Gym in Lonar taluka",
+    "Best gym in Lonar",
+    "Gym near Mehkar",
+    "Gym near Sultanpur",
+    "Gym in Sindkhed Raja",
+    "Gym in Chikhli Buldhana",
+    "AC gym with steam bath Buldhana",
+    "Luxury gym Buldhana district",
+    "Personal trainer Buldhana",
+    "Power Soul Fitness Lonar"
+  ],
   authors: [{ name: "Shiv Mapari" }],
   creator: "Power Soul Fitness",
   publisher: "Power Soul Fitness",
@@ -34,26 +48,53 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'PSF Lonar',
+    title: 'PSF Buldhana',
   },
   openGraph: {
-    title: 'Power Soul Fitness - Best Gym in Lonar',
-    description: 'The most premium fitness destination in Lonar. World-class equipment and expert coaching.',
+    title: 'Power Soul Fitness - Biggest Gym in Buldhana District (Lonar)',
+    description: 'The largest and most equipped fitness center in Buldhana district. Full AC, luxury steam bath, modern strength equipment & expert coaching.',
     url: 'https://powersoulfitness.com',
     siteName: 'Power Soul Fitness',
     locale: 'en_IN',
     type: 'website',
+    images: [
+      {
+        url: '/images/conquer.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Power Soul Fitness - Biggest Gym in Buldhana District',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Power Soul Fitness - Biggest Gym in Buldhana District | Lonar',
+    description: 'The largest fitness center in Buldhana district with full AC, steam bath, imported machines, personal training & ladies batches.',
+    images: ['/images/conquer.jpg'],
+    creator: '@powersoulfitness',
   },
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "HealthClub",
+  "@type": ["HealthClub", "ExerciseGym", "SportsActivityLocation"],
+  "@id": "https://powersoulfitness.com/#healthclub",
   "name": "Power Soul Fitness",
-  "image": "https://powersoulfitness.com/images/logo.png",
-  "@id": "https://powersoulfitness.com",
+  "alternateName": [
+    "PSF Lonar",
+    "Power Soul Gym Lonar",
+    "Biggest Gym in Buldhana District",
+    "Best Gym in Buldhana"
+  ],
+  "image": "https://powersoulfitness.com/images/conquer.jpg",
+  "logo": "https://powersoulfitness.com/images/logo.png",
   "url": "https://powersoulfitness.com",
   "telephone": "+919527958899",
+  "email": "powersoulfitness@gmail.com",
+  "priceRange": "₹₹",
+  "currenciesAccepted": "INR",
+  "paymentAccepted": "Cash, UPI, Credit Card, Debit Card, Net Banking",
+  "description": "Power Soul Fitness is the biggest and most advanced gym in Buldhana district, situated in Lonar taluka. Equipped with full air conditioning, luxury steam bath, modern imported machines, personal training, and dedicated ladies batch.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Opposite Limbi Lake, Loni Road",
@@ -64,20 +105,108 @@ const jsonLd = {
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 19.9868, // Approximate for Lonar
+    "latitude": 19.9868,
     "longitude": 76.5186
+  },
+  "hasMap": "https://maps.google.com/?q=Power+Soul+Fitness+Lonar",
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "Buldhana District"
+    },
+    {
+      "@type": "City",
+      "name": "Lonar"
+    },
+    {
+      "@type": "City",
+      "name": "Mehkar"
+    },
+    {
+      "@type": "City",
+      "name": "Sultanpur"
+    },
+    {
+      "@type": "City",
+      "name": "Sindkhed Raja"
+    },
+    {
+      "@type": "City",
+      "name": "Chikhli"
+    },
+    {
+      "@type": "City",
+      "name": "Khamgaon"
+    }
+  ],
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Air Conditioned Gym Floor",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Luxury Steam Bath",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Hot and Cold Showers",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Private Changing Rooms and Lockers",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Advance Heavy-Duty Bodybuilding Equipments",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Dedicated Women's Batches",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "High-Speed Wi-Fi and Sound System",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "24/7 CCTV Security and Free Parking",
+      "value": true
+    }
+  ],
+  "founder": {
+    "@type": "Person",
+    "@id": "https://powersoulfitness.com/#founder",
+    "name": "Shiv Mapari",
+    "jobTitle": "Founder & Head Fitness Coach",
+    "knowsAbout": ["Bodybuilding", "Hypertrophy Training", "Sports Nutrition", "Self-Defense"]
   },
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "06:00",
+      "opens": "05:00",
       "closes": "21:00"
     }
   ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "85",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
   "sameAs": [
     "https://www.facebook.com/powersoulfitness",
-    "https://www.instagram.com/powersoulfitness"
+    "https://www.instagram.com/powersoulfitness",
+    "https://api.whatsapp.com/send?phone=919527958899"
   ]
 };
 

@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import AnnouncementBanner from './AnnouncementBanner';
 import GoogleReviews from './GoogleReviews';
+import FAQ from './FAQ';
 
 
 type ServiceItem = {
@@ -168,6 +169,10 @@ export default function Home() {
             textAlign: 'center',
           }}
         >
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-primary/40 backdrop-blur-md mb-4 text-xs sm:text-sm font-bold tracking-widest uppercase text-white shadow-[0_0_20px_rgba(168,98,237,0.3)]">
+            <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
+            Biggest Gym in Buldhana District • Lonar
+          </div>
           <p className="text-xl sm:text-2xl md:text-3xl text-accent mb-3 drop-shadow-lg tracking-widest uppercase font-bold">
             {getContent('hero_subtitle', 'Keep Your Body')}
           </p>
@@ -223,9 +228,11 @@ export default function Home() {
             </div>
             <div className="welcome-content">
               <h2 style={{ fontSize: '3rem', marginBottom: '25px', lineHeight: '1.2' }}>Transform Your <span className="text-primary">Soul</span> & <span className="text-accent">Body</span></h2>
-              <p style={{ color: 'var(--text-grey)', marginBottom: '35px', fontSize: '1.15rem', lineHeight: '1.8' }}>
-                We are team POWER SOUL, providing the best guidance for fitness, nutrition, and wellness. 
-                Our mission is to give our youth a new addiction of fitness, rather than bad habits.
+              <p style={{ color: 'var(--text-grey)', marginBottom: '20px', fontSize: '1.15rem', lineHeight: '1.8' }}>
+                {getContent('home_about_desc1', 'Welcome to Power Soul Fitness, the biggest and most advanced gym in Buldhana district, located in Lonar taluka. Spanning a state-of-the-art facility opposite Limbi Lake, we bring top-tier gym culture, elite imported equipment, luxury steam baths, and AC comfort to Lonar and neighboring cities including Mehkar and Sultanpur.')}
+              </p>
+              <p style={{ color: 'var(--text-grey)', marginBottom: '35px', fontSize: '1.05rem', lineHeight: '1.8' }}>
+                {getContent('home_about_desc2', 'Led by founder Shiv Mapari, our mission is to empower youth and adults with fitness and wellness, steering them toward strength, mental peace, and healthy lifestyle habits.')}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
                 <div className="glass reveal animate-left" style={{ padding: '30px', borderLeft: '5px solid var(--primary)' }}>
@@ -332,7 +339,13 @@ export default function Home() {
       {isSectionEnabled('amenities') && (
         <section className="amenities reveal animate-up py-12 md:py-24" style={{ backgroundColor: 'var(--bg-dark)' }}>
           <div className="container">
-            <div className="section-title"><h2 className="gradient-text" style={{ fontSize: '3.5rem', textTransform: 'lowercase', marginBottom: '60px' }}>amenities</h2></div>
+            <div className="section-title text-center mb-16">
+              <p className="text-primary font-bold tracking-widest text-sm uppercase mb-3">District-Leading Luxury & Recovery</p>
+              <h2 className="gradient-text" style={{ fontSize: 'clamp(2.5rem, 5vw, 3.5rem)', textTransform: 'uppercase', marginBottom: '15px' }}>Top-Class Amenities</h2>
+              <p style={{ color: 'var(--text-grey)', maxWidth: '650px', margin: '0 auto', fontSize: '1.1rem' }}>
+                Experience the finest fitness and recovery amenities in Buldhana district — designed for performance, comfort, and elite training.
+              </p>
+            </div>
             <div className="glass reveal animate-up" style={{ padding: '60px 20px', textAlign: 'center', marginBottom: '30px', borderTop: '4px solid var(--primary)', backgroundColor: 'rgba(255,255,255,0.03)' }}>
               <i className="fas fa-snowflake fa-5x" style={{ color: 'var(--primary)', marginBottom: '30px' }}></i>
               <h3 style={{ textTransform: 'uppercase', letterSpacing: '2px', fontSize: '1.2rem', backgroundColor: 'rgba(0,0,0,0.7)', padding: '15px', display: 'inline-block', width: '100%', maxWidth: '600px', border: '1px solid rgba(255,255,255,0.1)' }}>Air Conditioned Gym</h3>
@@ -390,6 +403,9 @@ export default function Home() {
 
       {/* Google Reviews Section */}
       {isSectionEnabled('reviews') && <GoogleReviews />}
+
+      {/* FAQ Section for AEO / GEO */}
+      <FAQ />
     </div>
   );
 }

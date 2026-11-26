@@ -9,8 +9,7 @@ const Footer = () => {
           <div className="footer-about">
             <h3 style={{ color: 'var(--primary)', marginBottom: '25px', fontSize: '1.5rem' }}>Power Soul <span style={{ color: 'var(--accent)' }}>Fitness</span></h3>
             <p style={{ color: 'var(--text-grey)', lineHeight: '1.8' }}>
-              Power Soul Fitness is the <strong>best gym in Lonar, Maharashtra</strong>. We provide expert guidance for fitness, nutrition, and mental wellness. 
-              Our mission is to help the Lonar community find their inner strength and achieve body transformation.
+              Power Soul Fitness is the <strong>biggest and best gym in Buldhana district</strong>, located in Lonar taluka. Featuring complete air conditioning, steam bath, premium equipment, and expert coaching. Proudly serving fitness enthusiasts across Lonar, Mehkar, Sultanpur, and Buldhana.
             </p>
             <div className="social-links" style={{ marginTop: '30px', display: 'flex', gap: '15px' }}>
               <a href="https://facebook.com/powersoulfitness" target="_blank" rel="noopener noreferrer" style={{ width: '40px', height: '40px', background: 'var(--glass)', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', transition: 'var(--transition)' }} className="social-icon">
@@ -25,7 +24,7 @@ const Footer = () => {
             </div>
           </div>
           <div className="footer-links">
-            <h3 style={{ marginBottom: '25px', fontSize: '1.3rem' }}>Fitness in Lonar</h3>
+            <h3 style={{ marginBottom: '25px', fontSize: '1.3rem' }}>Quick Links | Buldhana & Lonar</h3>
             <ul style={{ color: 'var(--text-grey)' }}>
               <li style={{ marginBottom: '12px' }}><Link href="/" style={{ transition: 'var(--transition)' }} className="hover-primary">Home</Link></li>
               <li style={{ marginBottom: '12px' }}><Link href="/about-us" style={{ transition: 'var(--transition)' }} className="hover-primary">About Us</Link></li>
@@ -53,7 +52,7 @@ const Footer = () => {
         </div>
         <div className="footer-bottom" style={{ borderTop: '1px solid var(--glass-border)', paddingTop: '30px', textAlign: 'center', color: 'var(--text-grey)', fontSize: '0.9rem' }}>
           <p>
-            Copyright © {new Date().getFullYear()} Power Soul Fitness. 
+            Copyright © {new Date().getFullYear()} Power Soul Fitness. The Biggest Gym in Buldhana District (Lonar).
             Designed & Developed by <a href="https://vjshrinath.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover-primary" style={{ color: 'var(--accent)', textDecoration: 'none', fontWeight: '600' }}>Vijay Shrinath</a>.
           </p>
         </div>

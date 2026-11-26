@@ -6,8 +6,26 @@ export const dynamic = 'force-dynamic';
 export const runtime = 'edge';
 
 export const metadata = {
-  title: 'Gallery | Power Soul Fitness',
-  description: 'Glimpses of Power Soul Fitness Gym - Equipment, Facilities and Transformations.',
+  title: 'Gym Gallery & Facilities | Power Soul Fitness Lonar',
+  description: 'Explore state-of-the-art gym equipment, strength training areas, and workout facilities at Power Soul Fitness in Lonar, Maharashtra.',
+  alternates: {
+    canonical: '/gallery',
+  },
+  openGraph: {
+    title: 'Gym Gallery & Facilities | Power Soul Fitness Lonar',
+    description: 'Explore elite gym facilities, strength equipment, and workout spaces at Power Soul Fitness in Lonar, Maharashtra.',
+    url: 'https://powersoulfitness.com/gallery',
+    siteName: 'Power Soul Fitness',
+    locale: 'en_IN',
+    type: 'website',
+    images: [{ url: '/images/conquer.jpg', width: 1200, height: 630, alt: 'Power Soul Fitness Lonar Facilities' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Gym Gallery & Facilities | Power Soul Fitness Lonar',
+    description: 'Explore elite gym facilities and strength equipment in Lonar, Maharashtra.',
+    images: ['/images/conquer.jpg'],
+  },
 };
 
 export default async function GalleryPage() {
@@ -74,7 +92,7 @@ export default async function GalleryPage() {
                 {/* Image */}
                 <img
                   src={img.url}
-                  alt={`Gym Gallery ${index + 1}`}
+                  alt={`Power Soul Fitness Lonar Gym Training Facility - ${index + 1}`}
                   className="w-full h-auto transition-all duration-1000 group-hover:scale-105 group-hover:brightness-110"
                   loading="lazy"
                 />

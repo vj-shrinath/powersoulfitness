@@ -89,7 +89,7 @@ export default function ServicesClient() {
             </p>
             <h2 style={{ fontSize: 'clamp(2rem, 4vw, 2.8rem)', fontWeight: 900, color: '#fff' }}>
               Best Fitness Services in{' '}
-              <span style={{ color: 'var(--primary)' }}>Lonar</span>
+              <span style={{ color: 'var(--primary)' }}>Lonar & Buldhana District</span>
             </h2>
             <div style={{ width: '60px', height: '4px', background: 'var(--primary)', margin: '20px auto 0', borderRadius: '2px', boxShadow: '0 0 12px rgba(168,98,237,0.6)' }} />
           </div>
